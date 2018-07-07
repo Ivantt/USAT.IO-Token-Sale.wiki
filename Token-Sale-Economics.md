@@ -4,8 +4,12 @@ Token Supply Mint: 1,525,000,000
 Network: Ethereum 
 Decimals: 6
 Symbol: USAT
-Price: 
-1. Pre Sale - 0.0002424942263 per token
+Price Per Token in Ethereum
+ 1. Pre Sale - 0.0001616628176 ETH
+ 2. Phase One - 0.0002424942263 ETH
+ 3. Phase Two - 0.0004849884527 ETH
+
+
 
 
 
