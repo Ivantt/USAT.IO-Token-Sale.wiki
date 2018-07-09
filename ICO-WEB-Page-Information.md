@@ -1,4 +1,4 @@
-
+THis information is found on https://usat.io/pages/ico/
 Token name: USAT.IO
 Token Supply Mint: 1,525,000,000
 Network: Ethereum 
