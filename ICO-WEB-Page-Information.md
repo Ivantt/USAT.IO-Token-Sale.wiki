@@ -9,9 +9,10 @@ Price Per Token in Ethereum
  2. Phase One - 0.0002424942263 ETH
  3. Phase Two - 0.0004849884527 ETH
 
-Payout Levels
-1. Operational 2309(ETH)
-2. Phase One 6547(ETH)
+Payout Levels (ETH)
+1. Operational 2309
+2. Phase One 6547
+3. Phase Two 123268
 
 
 
