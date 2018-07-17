@@ -4,7 +4,8 @@ Tokens In the economy	675,000,000.00 (Sale Contracts	+ All Distributions of Toke
 	
 Cold Storage	850,000,000.00
 	
-Tokens left over(Approx)	108,928,090.87
+Tokens left over(Approx)	~108,928,090.87
 	
+
 
 	
